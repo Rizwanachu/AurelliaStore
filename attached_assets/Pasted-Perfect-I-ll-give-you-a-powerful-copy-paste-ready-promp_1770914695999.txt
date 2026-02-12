@@ -1,0 +1,269 @@
+Perfect. I’ll give you a powerful, copy-paste ready prompt you can use inside Replit AI (or any AI coding agent) to build a full luxury fashion eCommerce website and deploy it on Vercel.
+
+This is structured so the AI builds it properly — not a basic template.
+
+You can replace the brand name later. For now I’ll use “Aurelle” (short, elegant, premium feel). You can swap with Noira Studio / Eloria Label / Velmira etc.
+
+🔥 MASTER PROMPT FOR REPLIT AI
+
+Copy everything below and paste into Replit AI:
+
+Build a full-stack premium fashion eCommerce website called Aurelle.
+
+Tech Stack:
+
+Next.js (App Router)
+
+Tailwind CSS
+
+MongoDB (Mongoose)
+
+NextAuth (email + password login)
+
+Cloudinary (image uploads)
+
+Razorpay (payments)
+
+Shiprocket API integration (for order tracking)
+
+Deploy-ready for Vercel
+
+The brand is a luxury women’s fashion label offering premium occasion and festive wear across India.
+
+Design Requirements:
+
+Minimal, elegant, high-end look
+
+Color theme: Beige (#F5F0E6) + Black (#111111) with subtle gold accents
+
+Serif font for logo (Playfair Display)
+
+Clean sans-serif for body (Inter)
+
+Lots of white space
+
+Smooth animations
+
+Premium product card hover effects
+
+Mobile-first responsive design
+
+Instagram-style aesthetic
+
+CORE FEATURES
+1. Authentication
+
+User signup/login (email + password)
+
+JWT session handling
+
+Forgot password
+
+Profile page
+
+Order history page
+
+Admin role support
+
+2. Admin Dashboard (Protected Route)
+
+Admin must be able to:
+
+Add product
+
+Edit product
+
+Delete product
+
+Upload multiple product images
+
+Add:
+
+Product title
+
+Description
+
+Price
+
+Discount price
+
+SKU
+
+Category
+
+Fabric
+
+Sizes (S, M, L, XL etc.)
+
+Color variants
+
+Stock quantity
+
+Tags
+
+Toggle featured products
+
+View all orders
+
+Update order status:
+
+Pending
+
+Confirmed
+
+Shipped
+
+Delivered
+
+Add tracking number
+
+See total revenue analytics
+
+Dashboard UI must be clean, elegant and easy to manage.
+
+3. Product System
+
+Product Page Must Include:
+
+Image gallery with zoom
+
+Variant selection (size, color)
+
+Dynamic price update
+
+Add to cart
+
+Wishlist
+
+Related products section
+
+Reviews section
+
+Estimated delivery date
+
+COD availability badge
+
+4. Cart & Checkout
+
+Add to cart
+
+Remove from cart
+
+Update quantity
+
+Razorpay integration
+
+COD option
+
+Address management
+
+Order confirmation page
+
+Email confirmation
+
+5. Order Tracking
+
+User can track order via:
+
+Order ID
+
+Tracking number
+
+Shiprocket API integration
+
+Display live order status timeline
+
+6. Homepage Layout
+
+Sections:
+
+Hero banner with luxury model image
+
+“New Arrivals”
+
+“Best Sellers”
+
+Limited Collection banner
+
+Customer reviews
+
+Instagram feed preview
+
+Newsletter signup
+
+Footer with:
+
+About
+
+Shipping policy
+
+Returns
+
+Contact
+
+Social links
+
+7. SEO Optimization
+
+Dynamic meta titles
+
+Product schema markup
+
+Sitemap generation
+
+Clean URLs
+
+8. Performance
+
+Image optimization
+
+Lazy loading
+
+Fast load speed
+
+Optimized for Vercel deployment
+
+9. Folder Structure
+
+Use proper scalable structure:
+
+/app
+/components
+/lib
+/models
+/api
+/middleware
+/context
+
+Include environment variables template (.env.example)
+
+10. Bonus Features
+
+Discount code system
+
+Flash sale timer
+
+Inventory low-stock alert
+
+Admin notification panel
+
+Secure API routes
+
+Role-based access control
+
+Deployment:
+
+Configure for Vercel
+
+Provide deployment instructions
+
+Provide MongoDB Atlas setup guide
+
+Provide Razorpay setup steps
+
+Provide Shiprocket API setup guide
+
+End Result:
+This must look like a premium Indian luxury brand website similar to high-end Instagram fashion boutiques, not a generic template store.
+
+Focus heavily on elegance, spacing, typography, and luxury aesthetics.
